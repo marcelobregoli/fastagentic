@@ -13,6 +13,10 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    ignore:
+      # CrewAI 1.15.x currently requires httpx 0.28.x. Re-enable after upstream compatibility.
+      - dependency-name: httpx
+        versions: [">=0.29.0"]
     groups:
       uv:
         patterns: ["*"]
